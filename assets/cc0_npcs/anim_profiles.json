@@ -1,0 +1,75 @@
+{
+  "version": "1.0.0",
+  "shared_animation_glb": "assets/animations/changan_shared_anims.glb",
+  "profiles": {
+    "adult_standard": {
+      "description": "青年/中年标准市民与文士",
+      "timeScale": 1.0,
+      "weight": 1.0,
+      "boneScale": {
+        "upperarm_l": 0.90,
+        "upperarm_r": 0.90,
+        "thigh_l": 0.95,
+        "thigh_r": 0.95
+      },
+      "defaultClips": ["idle", "walk", "idle_talk", "wave_interact"]
+    },
+    "noble_lady": {
+      "description": "仕女与齐胸襦裙女性（限制迈腿步幅防止长裙膝部穿模）",
+      "timeScale": 0.92,
+      "weight": 0.88,
+      "boneScale": {
+        "thigh_l": 0.68,
+        "thigh_r": 0.68,
+        "calf_l": 0.72,
+        "calf_r": 0.72,
+        "upperarm_l": 0.78,
+        "upperarm_r": 0.78
+      },
+      "defaultClips": ["idle", "walk_formal", "idle_talk", "wave_interact"]
+    },
+    "child": {
+      "description": "儿童（独立降低肩臂旋转幅度、略加快步频，适配 0.9m~1.15m 骨架）",
+      "timeScale": 1.18,
+      "weight": 0.85,
+      "boneScale": {
+        "clavicle_l": 0.35,
+        "clavicle_r": 0.35,
+        "upperarm_l": 0.45,
+        "upperarm_r": 0.45,
+        "lowerarm_l": 0.65,
+        "lowerarm_r": 0.65,
+        "thigh_l": 0.85,
+        "thigh_r": 0.85
+      },
+      "defaultClips": ["idle", "walk", "jog", "idle_lantern", "wave_interact"]
+    },
+    "elder": {
+      "description": "老人（放慢步频、减小脊柱与下肢摆幅，保持胡须与拐杖稳定）",
+      "timeScale": 0.74,
+      "weight": 0.78,
+      "boneScale": {
+        "spine_01": 0.65,
+        "spine_02": 0.65,
+        "thigh_l": 0.65,
+        "thigh_r": 0.65,
+        "upperarm_l": 0.68,
+        "upperarm_r": 0.68,
+        "head": 0.75
+      },
+      "defaultClips": ["idle", "walk_formal", "idle_talk", "sit_idle"]
+    },
+    "stout": {
+      "description": "胖掌柜/丰腴商贩（适度外展上臂避免摆臂穿模躯干）",
+      "timeScale": 0.88,
+      "weight": 0.85,
+      "boneScale": {
+        "upperarm_l": 0.72,
+        "upperarm_r": 0.72,
+        "thigh_l": 0.80,
+        "thigh_r": 0.80
+      },
+      "defaultClips": ["idle", "walk", "idle_talk", "carry_push", "pickup"]
+    }
+  }
+}

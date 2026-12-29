@@ -1,0 +1,2392 @@
+{
+  "generated_at": "2026-12-29",
+  "spec_version": "2.0.0-single-material-atlas",
+  "standard_rig": "game_engine (53 bones)",
+  "materials_per_character": 1,
+  "shared_animations": {
+    "rel_path": "assets/animations/changan_shared_anims.glb",
+    "license": "CC0-1.0 (Quaternius Universal Animation Library)",
+    "clips": 10,
+    "anim_profiles_config": "config/anim_profiles.json"
+  },
+  "summary": {
+    "cc0_npc_count": 40,
+    "total_lod_glbs": 120,
+    "total_lod0_opt_mb": 4.62,
+    "total_lod1_opt_mb": 2.4,
+    "total_lod2_opt_mb": 1.46,
+    "materials_per_npc": 1
+  },
+  "cc0_characters": [
+    {
+      "id": "npc_01_tang_scholar",
+      "name_zh": "青衫举子",
+      "role_zh": "文士",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.4,
+        "gender": 0.95,
+        "height": 0.68,
+        "weight": 0.36,
+        "muscle": 0.35,
+        "proportions": 0.55,
+        "race": {
+          "asian": 0.92,
+          "caucasian": 0.05,
+          "african": 0.03
+        }
+      },
+      "garment": "yuanlingpao",
+      "headwear": "futou",
+      "prop": "scroll",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.864,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_01_tang_scholar_lod0.glb",
+          "triangles": 10156,
+          "mb": 0.366,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_01_tang_scholar_lod0_opt.glb",
+          "opt_mb": 0.111,
+          "opt_tris": 10156
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_01_tang_scholar_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.185,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_01_tang_scholar_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_01_tang_scholar_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.111,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_01_tang_scholar_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 2.44,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_01_tang_scholar.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_02_tang_lady",
+      "name_zh": "石榴裙仕女",
+      "role_zh": "仕女",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.36,
+        "gender": 0.05,
+        "height": 0.48,
+        "weight": 0.44,
+        "muscle": 0.22,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "qixiong_ruqun",
+      "headwear": "shuanghuan_ji",
+      "prop": "fan",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.501,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_02_tang_lady_lod0.glb",
+          "triangles": 11040,
+          "mb": 0.405,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_02_tang_lady_lod0_opt.glb",
+          "opt_mb": 0.118,
+          "opt_tris": 11040
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_02_tang_lady_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.196,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_02_tang_lady_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_02_tang_lady_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.123,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_02_tang_lady_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.74,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_02_tang_lady.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_03_lantern_girl",
+      "name_zh": "提灯女童",
+      "role_zh": "儿童",
+      "anim_profile": "child",
+      "phenotype": {
+        "age": 0.14,
+        "gender": 0.15,
+        "height": 0.22,
+        "weight": 0.48,
+        "muscle": 0.2,
+        "proportions": 0.45,
+        "race": {
+          "asian": 0.95,
+          "caucasian": 0.03,
+          "african": 0.02
+        }
+      },
+      "garment": "duanru_ku",
+      "headwear": "shuangya_ji",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 0.961,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_03_lantern_girl_lod0.glb",
+          "triangles": 10952,
+          "mb": 0.393,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_03_lantern_girl_lod0_opt.glb",
+          "opt_mb": 0.116,
+          "opt_tris": 10952
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_03_lantern_girl_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.187,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_03_lantern_girl_lod1_opt.glb",
+          "opt_mb": 0.059,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_03_lantern_girl_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.113,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_03_lantern_girl_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.86,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_03_lantern_girl.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_04_stout_shopkeeper",
+      "name_zh": "西市胖掌柜",
+      "role_zh": "商贩",
+      "anim_profile": "stout",
+      "phenotype": {
+        "age": 0.66,
+        "gender": 0.96,
+        "height": 0.52,
+        "weight": 0.86,
+        "muscle": 0.45,
+        "proportions": 0.42,
+        "race": {
+          "asian": 0.9,
+          "caucasian": 0.07,
+          "african": 0.03
+        }
+      },
+      "garment": "shangfan_apron",
+      "headwear": "merchant_cap",
+      "prop": "satchel",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.697,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_04_stout_shopkeeper_lod0.glb",
+          "triangles": 10940,
+          "mb": 0.395,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_04_stout_shopkeeper_lod0_opt.glb",
+          "opt_mb": 0.119,
+          "opt_tris": 10940
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_04_stout_shopkeeper_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.189,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_04_stout_shopkeeper_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_04_stout_shopkeeper_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.116,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_04_stout_shopkeeper_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.64,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_04_stout_shopkeeper.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_05_elder_craftsman",
+      "name_zh": "白须老匠人",
+      "role_zh": "工匠",
+      "anim_profile": "elder",
+      "phenotype": {
+        "age": 0.9,
+        "gender": 0.94,
+        "height": 0.44,
+        "weight": 0.32,
+        "muscle": 0.38,
+        "proportions": 0.48,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "shangfan_apron",
+      "headwear": "elder_topknot",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.671,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_05_elder_craftsman_lod0.glb",
+          "triangles": 11284,
+          "mb": 0.405,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_05_elder_craftsman_lod0_opt.glb",
+          "opt_mb": 0.121,
+          "opt_tris": 11284
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_05_elder_craftsman_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.189,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_05_elder_craftsman_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_05_elder_craftsman_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.115,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_05_elder_craftsman_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1793
+        }
+      },
+      "elapsed_sec": 1.74,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_05_elder_craftsman.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_06_hu_merchant",
+      "name_zh": "丝路胡商",
+      "role_zh": "商贩",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.54,
+        "gender": 0.98,
+        "height": 0.78,
+        "weight": 0.56,
+        "muscle": 0.68,
+        "proportions": 0.56,
+        "race": {
+          "asian": 0.38,
+          "caucasian": 0.56,
+          "african": 0.06
+        }
+      },
+      "garment": "hufu_robe",
+      "headwear": "hufu_hat",
+      "prop": "satchel",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 2.214,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_06_hu_merchant_lod0.glb",
+          "triangles": 10620,
+          "mb": 0.385,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_06_hu_merchant_lod0_opt.glb",
+          "opt_mb": 0.116,
+          "opt_tris": 10620
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_06_hu_merchant_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.19,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_06_hu_merchant_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_06_hu_merchant_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.116,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_06_hu_merchant_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.88,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_06_hu_merchant.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_07_crimson_official",
+      "name_zh": "绯袍文官",
+      "role_zh": "文士",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.58,
+        "gender": 0.96,
+        "height": 0.72,
+        "weight": 0.58,
+        "muscle": 0.4,
+        "proportions": 0.52,
+        "race": {
+          "asian": 0.92,
+          "caucasian": 0.05,
+          "african": 0.03
+        }
+      },
+      "garment": "lanpao",
+      "headwear": "futou",
+      "prop": "scroll",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 2.05,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_07_crimson_official_lod0.glb",
+          "triangles": 10380,
+          "mb": 0.374,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_07_crimson_official_lod0_opt.glb",
+          "opt_mb": 0.113,
+          "opt_tris": 10380
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_07_crimson_official_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.185,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_07_crimson_official_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_07_crimson_official_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.112,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_07_crimson_official_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.78,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_07_crimson_official.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_08_young_poet",
+      "name_zh": "月白诗客",
+      "role_zh": "文士",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.32,
+        "gender": 0.92,
+        "height": 0.64,
+        "weight": 0.28,
+        "muscle": 0.3,
+        "proportions": 0.58,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "yuanlingpao",
+      "headwear": "soft_futou",
+      "prop": "fan",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.704,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_08_young_poet_lod0.glb",
+          "triangles": 10248,
+          "mb": 0.376,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_08_young_poet_lod0_opt.glb",
+          "opt_mb": 0.111,
+          "opt_tris": 10248
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_08_young_poet_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.192,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_08_young_poet_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_08_young_poet_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.118,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_08_young_poet_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1794
+        }
+      },
+      "elapsed_sec": 2.16,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_08_young_poet.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_09_elder_confucian",
+      "name_zh": "灰袍老儒",
+      "role_zh": "文士",
+      "anim_profile": "elder",
+      "phenotype": {
+        "age": 0.86,
+        "gender": 0.95,
+        "height": 0.54,
+        "weight": 0.34,
+        "muscle": 0.28,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "elder_robe",
+      "headwear": "elder_topknot",
+      "prop": "walking_staff",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.721,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_09_elder_confucian_lod0.glb",
+          "triangles": 10372,
+          "mb": 0.376,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_09_elder_confucian_lod0_opt.glb",
+          "opt_mb": 0.113,
+          "opt_tris": 10372
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_09_elder_confucian_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.187,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_09_elder_confucian_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_09_elder_confucian_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.114,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_09_elder_confucian_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.76,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_09_elder_confucian.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_10_male_attendant",
+      "name_zh": "褐袍侍从",
+      "role_zh": "侍从",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.34,
+        "gender": 0.94,
+        "height": 0.56,
+        "weight": 0.42,
+        "muscle": 0.54,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.92,
+          "caucasian": 0.05,
+          "african": 0.03
+        }
+      },
+      "garment": "yuanlingpao",
+      "headwear": "merchant_cap",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.583,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_10_male_attendant_lod0.glb",
+          "triangles": 10336,
+          "mb": 0.377,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_10_male_attendant_lod0_opt.glb",
+          "opt_mb": 0.113,
+          "opt_tris": 10336
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_10_male_attendant_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.189,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_10_male_attendant_lod1_opt.glb",
+          "opt_mb": 0.059,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_10_male_attendant_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.116,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_10_male_attendant_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.72,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_10_male_attendant.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_11_guard_escort",
+      "name_zh": "护院武士",
+      "role_zh": "侍从",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.46,
+        "gender": 0.99,
+        "height": 0.8,
+        "weight": 0.52,
+        "muscle": 0.82,
+        "proportions": 0.55,
+        "race": {
+          "asian": 0.85,
+          "caucasian": 0.12,
+          "african": 0.03
+        }
+      },
+      "garment": "hufu_robe",
+      "headwear": "soft_futou",
+      "prop": null,
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 2.136,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_11_guard_escort_lod0.glb",
+          "triangles": 10608,
+          "mb": 0.372,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_11_guard_escort_lod0_opt.glb",
+          "opt_mb": 0.115,
+          "opt_tris": 10608
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_11_guard_escort_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.177,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_11_guard_escort_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_11_guard_escort_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.103,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_11_guard_escort_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1793
+        }
+      },
+      "elapsed_sec": 1.78,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_11_guard_escort.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_12_book_boy",
+      "name_zh": "书童小厮",
+      "role_zh": "侍从",
+      "anim_profile": "child",
+      "phenotype": {
+        "age": 0.2,
+        "gender": 0.88,
+        "height": 0.3,
+        "weight": 0.34,
+        "muscle": 0.32,
+        "proportions": 0.48,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "duanru_ku",
+      "headwear": "merchant_cap",
+      "prop": "scroll",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.246,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_12_book_boy_lod0.glb",
+          "triangles": 10304,
+          "mb": 0.372,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_12_book_boy_lod0_opt.glb",
+          "opt_mb": 0.113,
+          "opt_tris": 10304
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_12_book_boy_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.186,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_12_book_boy_lod1_opt.glb",
+          "opt_mb": 0.059,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_12_book_boy_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.112,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_12_book_boy_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.8,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_12_book_boy.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_13_pipa_musician",
+      "name_zh": "琵琶乐伎",
+      "role_zh": "乐师",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.34,
+        "gender": 0.04,
+        "height": 0.52,
+        "weight": 0.38,
+        "muscle": 0.24,
+        "proportions": 0.54,
+        "race": {
+          "asian": 0.9,
+          "caucasian": 0.08,
+          "african": 0.02
+        }
+      },
+      "garment": "musician_robe",
+      "headwear": "duoma_ji",
+      "prop": "pipa",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.469,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_13_pipa_musician_lod0.glb",
+          "triangles": 10716,
+          "mb": 0.392,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_13_pipa_musician_lod0_opt.glb",
+          "opt_mb": 0.115,
+          "opt_tris": 10716
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_13_pipa_musician_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.193,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_13_pipa_musician_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_13_pipa_musician_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.12,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_13_pipa_musician_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.88,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_13_pipa_musician.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_14_flute_musician",
+      "name_zh": "竹笛女乐师",
+      "role_zh": "乐师",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.38,
+        "gender": 0.06,
+        "height": 0.5,
+        "weight": 0.36,
+        "muscle": 0.22,
+        "proportions": 0.52,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "banbi_ruqun",
+      "headwear": "gao_ji",
+      "prop": "flute",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.546,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_14_flute_musician_lod0.glb",
+          "triangles": 10908,
+          "mb": 0.394,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_14_flute_musician_lod0_opt.glb",
+          "opt_mb": 0.118,
+          "opt_tris": 10908
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_14_flute_musician_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.19,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_14_flute_musician_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_14_flute_musician_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.116,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_14_flute_musician_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.78,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_14_flute_musician.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_15_court_noblewoman",
+      "name_zh": "杏黄高髻贵妇",
+      "role_zh": "游客",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.48,
+        "gender": 0.05,
+        "height": 0.56,
+        "weight": 0.62,
+        "muscle": 0.24,
+        "proportions": 0.48,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "qixiong_ruqun",
+      "headwear": "gao_ji",
+      "prop": "fan",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.713,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_15_court_noblewoman_lod0.glb",
+          "triangles": 10752,
+          "mb": 0.395,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_15_court_noblewoman_lod0_opt.glb",
+          "opt_mb": 0.116,
+          "opt_tris": 10752
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_15_court_noblewoman_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.196,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_15_court_noblewoman_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_15_court_noblewoman_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.122,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_15_court_noblewoman_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.81,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_15_court_noblewoman.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_16_banbi_maiden",
+      "name_zh": "半臂游春少女",
+      "role_zh": "游客",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.28,
+        "gender": 0.04,
+        "height": 0.42,
+        "weight": 0.34,
+        "muscle": 0.2,
+        "proportions": 0.52,
+        "race": {
+          "asian": 0.95,
+          "caucasian": 0.03,
+          "african": 0.02
+        }
+      },
+      "garment": "banbi_ruqun",
+      "headwear": "shuanghuan_ji",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.37,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_16_banbi_maiden_lod0.glb",
+          "triangles": 11476,
+          "mb": 0.411,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_16_banbi_maiden_lod0_opt.glb",
+          "opt_mb": 0.121,
+          "opt_tris": 11476
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_16_banbi_maiden_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.189,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_16_banbi_maiden_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_16_banbi_maiden_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.116,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_16_banbi_maiden_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.84,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_16_banbi_maiden.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_17_lotus_lady",
+      "name_zh": "藕荷交领女客",
+      "role_zh": "市民",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.44,
+        "gender": 0.06,
+        "height": 0.46,
+        "weight": 0.48,
+        "muscle": 0.26,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "ruqun",
+      "headwear": "duoma_ji",
+      "prop": null,
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.549,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_17_lotus_lady_lod0.glb",
+          "triangles": 10648,
+          "mb": 0.383,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_17_lotus_lady_lod0_opt.glb",
+          "opt_mb": 0.115,
+          "opt_tris": 10648
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_17_lotus_lady_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.186,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_17_lotus_lady_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_17_lotus_lady_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.113,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_17_lotus_lady_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.72,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_17_lotus_lady.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_18_silk_maid",
+      "name_zh": "青衣侍女",
+      "role_zh": "侍从",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.3,
+        "gender": 0.06,
+        "height": 0.4,
+        "weight": 0.36,
+        "muscle": 0.28,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "ruqun",
+      "headwear": "shuangya_ji",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.306,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_18_silk_maid_lod0.glb",
+          "triangles": 11016,
+          "mb": 0.394,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_18_silk_maid_lod0_opt.glb",
+          "opt_mb": 0.118,
+          "opt_tris": 11016
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_18_silk_maid_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.186,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_18_silk_maid_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_18_silk_maid_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.113,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_18_silk_maid_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.85,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_18_silk_maid.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_19_market_auntie",
+      "name_zh": "市集大娘",
+      "role_zh": "商贩",
+      "anim_profile": "stout",
+      "phenotype": {
+        "age": 0.62,
+        "gender": 0.08,
+        "height": 0.44,
+        "weight": 0.78,
+        "muscle": 0.36,
+        "proportions": 0.44,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "shangfan_apron",
+      "headwear": "merchant_cap",
+      "prop": "goods_basket",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.554,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_19_market_auntie_lod0.glb",
+          "triangles": 10704,
+          "mb": 0.389,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_19_market_auntie_lod0_opt.glb",
+          "opt_mb": 0.117,
+          "opt_tris": 10704
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_19_market_auntie_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.19,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_19_market_auntie_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_19_market_auntie_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.117,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_19_market_auntie_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.97,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_19_market_auntie.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_20_elder_granny",
+      "name_zh": "慈祥老妪",
+      "role_zh": "市民",
+      "anim_profile": "elder",
+      "phenotype": {
+        "age": 0.88,
+        "gender": 0.06,
+        "height": 0.36,
+        "weight": 0.42,
+        "muscle": 0.22,
+        "proportions": 0.46,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "ruqun",
+      "headwear": "merchant_cap",
+      "prop": "walking_staff",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.481,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_20_elder_granny_lod0.glb",
+          "triangles": 10360,
+          "mb": 0.374,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_20_elder_granny_lod0_opt.glb",
+          "opt_mb": 0.114,
+          "opt_tris": 10360
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_20_elder_granny_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.186,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_20_elder_granny_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_20_elder_granny_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.112,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_20_elder_granny_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.75,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_A\\npc_20_elder_granny.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_21_playful_boy",
+      "name_zh": "顽皮男童",
+      "role_zh": "儿童",
+      "anim_profile": "child",
+      "phenotype": {
+        "age": 0.16,
+        "gender": 0.88,
+        "height": 0.24,
+        "weight": 0.44,
+        "muscle": 0.3,
+        "proportions": 0.46,
+        "race": {
+          "asian": 0.95,
+          "caucasian": 0.03,
+          "african": 0.02
+        }
+      },
+      "garment": "duanru_ku",
+      "headwear": "merchant_cap",
+      "prop": null,
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.099,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_21_playful_boy_lod0.glb",
+          "triangles": 10260,
+          "mb": 0.368,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_21_playful_boy_lod0_opt.glb",
+          "opt_mb": 0.111,
+          "opt_tris": 10260
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_21_playful_boy_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.183,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_21_playful_boy_lod1_opt.glb",
+          "opt_mb": 0.059,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_21_playful_boy_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.109,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_21_playful_boy_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 2.66,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_21_playful_boy.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_22_festival_girl",
+      "name_zh": "花灯小妹",
+      "role_zh": "儿童",
+      "anim_profile": "child",
+      "phenotype": {
+        "age": 0.12,
+        "gender": 0.1,
+        "height": 0.18,
+        "weight": 0.52,
+        "muscle": 0.18,
+        "proportions": 0.44,
+        "race": {
+          "asian": 0.95,
+          "caucasian": 0.03,
+          "african": 0.02
+        }
+      },
+      "garment": "banbi_ruqun",
+      "headwear": "shuangya_ji",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 0.885,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_22_festival_girl_lod0.glb",
+          "triangles": 11240,
+          "mb": 0.401,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_22_festival_girl_lod0_opt.glb",
+          "opt_mb": 0.12,
+          "opt_tris": 11240
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_22_festival_girl_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.186,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_22_festival_girl_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_22_festival_girl_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.113,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_22_festival_girl_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 2.05,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_22_festival_girl.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_23_drum_boy",
+      "name_zh": "小鼓童",
+      "role_zh": "儿童",
+      "anim_profile": "child",
+      "phenotype": {
+        "age": 0.18,
+        "gender": 0.9,
+        "height": 0.28,
+        "weight": 0.4,
+        "muscle": 0.34,
+        "proportions": 0.48,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "duanru_ku",
+      "headwear": "shuangya_ji",
+      "prop": "flute",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.175,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_23_drum_boy_lod0.glb",
+          "triangles": 10672,
+          "mb": 0.384,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_23_drum_boy_lod0_opt.glb",
+          "opt_mb": 0.114,
+          "opt_tris": 10672
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_23_drum_boy_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.187,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_23_drum_boy_lod1_opt.glb",
+          "opt_mb": 0.059,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_23_drum_boy_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.114,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_23_drum_boy_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.83,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_23_drum_boy.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_24_chubby_boy",
+      "name_zh": "胖嘟嘟小儿",
+      "role_zh": "儿童",
+      "anim_profile": "child",
+      "phenotype": {
+        "age": 0.13,
+        "gender": 0.86,
+        "height": 0.2,
+        "weight": 0.78,
+        "muscle": 0.24,
+        "proportions": 0.42,
+        "race": {
+          "asian": 0.95,
+          "caucasian": 0.03,
+          "african": 0.02
+        }
+      },
+      "garment": "duanru_ku",
+      "headwear": "merchant_cap",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 0.984,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_24_chubby_boy_lod0.glb",
+          "triangles": 10576,
+          "mb": 0.381,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_24_chubby_boy_lod0_opt.glb",
+          "opt_mb": 0.114,
+          "opt_tris": 10576
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_24_chubby_boy_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.186,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_24_chubby_boy_lod1_opt.glb",
+          "opt_mb": 0.059,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_24_chubby_boy_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.113,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_24_chubby_boy_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 2.03,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_24_chubby_boy.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_25_teen_girl",
+      "name_zh": "豆蔻少女",
+      "role_zh": "游客",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.24,
+        "gender": 0.08,
+        "height": 0.36,
+        "weight": 0.36,
+        "muscle": 0.22,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.95,
+          "caucasian": 0.03,
+          "african": 0.02
+        }
+      },
+      "garment": "qixiong_ruqun",
+      "headwear": "shuanghuan_ji",
+      "prop": "fan",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.293,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_25_teen_girl_lod0.glb",
+          "triangles": 11040,
+          "mb": 0.406,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_25_teen_girl_lod0_opt.glb",
+          "opt_mb": 0.118,
+          "opt_tris": 11040
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_25_teen_girl_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.197,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_25_teen_girl_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_25_teen_girl_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.124,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_25_teen_girl_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.91,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_25_teen_girl.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_26_teen_apprentice",
+      "name_zh": "少年学徒",
+      "role_zh": "工匠",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.24,
+        "gender": 0.9,
+        "height": 0.42,
+        "weight": 0.32,
+        "muscle": 0.44,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "shangfan_apron",
+      "headwear": "merchant_cap",
+      "prop": "goods_basket",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.383,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_26_teen_apprentice_lod0.glb",
+          "triangles": 10704,
+          "mb": 0.388,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_26_teen_apprentice_lod0_opt.glb",
+          "opt_mb": 0.116,
+          "opt_tris": 10704
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_26_teen_apprentice_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.189,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_26_teen_apprentice_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_26_teen_apprentice_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.116,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_26_teen_apprentice_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.8,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_26_teen_apprentice.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_27_tea_vendor",
+      "name_zh": "茶肆伙计",
+      "role_zh": "商贩",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.36,
+        "gender": 0.94,
+        "height": 0.58,
+        "weight": 0.38,
+        "muscle": 0.46,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.92,
+          "caucasian": 0.05,
+          "african": 0.03
+        }
+      },
+      "garment": "shangfan_apron",
+      "headwear": "merchant_cap",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.638,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_27_tea_vendor_lod0.glb",
+          "triangles": 10968,
+          "mb": 0.395,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_27_tea_vendor_lod0_opt.glb",
+          "opt_mb": 0.119,
+          "opt_tris": 10968
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_27_tea_vendor_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.189,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_27_tea_vendor_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_27_tea_vendor_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.115,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_27_tea_vendor_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1794
+        }
+      },
+      "elapsed_sec": 1.98,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_27_tea_vendor.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_28_silk_trader",
+      "name_zh": "锦缎绸商",
+      "role_zh": "商贩",
+      "anim_profile": "stout",
+      "phenotype": {
+        "age": 0.56,
+        "gender": 0.96,
+        "height": 0.62,
+        "weight": 0.74,
+        "muscle": 0.42,
+        "proportions": 0.48,
+        "race": {
+          "asian": 0.9,
+          "caucasian": 0.07,
+          "african": 0.03
+        }
+      },
+      "garment": "lanpao",
+      "headwear": "soft_futou",
+      "prop": "satchel",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.894,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_28_silk_trader_lod0.glb",
+          "triangles": 10656,
+          "mb": 0.384,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_28_silk_trader_lod0_opt.glb",
+          "opt_mb": 0.116,
+          "opt_tris": 10656
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_28_silk_trader_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.187,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_28_silk_trader_lod1_opt.glb",
+          "opt_mb": 0.065,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_28_silk_trader_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.114,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_28_silk_trader_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1794
+        }
+      },
+      "elapsed_sec": 1.81,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_28_silk_trader.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_29_bamboo_traveler",
+      "name_zh": "斗笠行客",
+      "role_zh": "游客",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.44,
+        "gender": 0.96,
+        "height": 0.7,
+        "weight": 0.4,
+        "muscle": 0.62,
+        "proportions": 0.54,
+        "race": {
+          "asian": 0.91,
+          "caucasian": 0.06,
+          "african": 0.03
+        }
+      },
+      "garment": "yuanlingpao",
+      "headwear": "bamboo_hat",
+      "prop": "walking_staff",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.963,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_29_bamboo_traveler_lod0.glb",
+          "triangles": 9860,
+          "mb": 0.361,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_29_bamboo_traveler_lod0_opt.glb",
+          "opt_mb": 0.109,
+          "opt_tris": 9860
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_29_bamboo_traveler_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.188,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_29_bamboo_traveler_lod1_opt.glb",
+          "opt_mb": 0.065,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_29_bamboo_traveler_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.115,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_29_bamboo_traveler_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.8,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_29_bamboo_traveler.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_30_carpenter",
+      "name_zh": "木作巧匠",
+      "role_zh": "工匠",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.5,
+        "gender": 0.98,
+        "height": 0.66,
+        "weight": 0.48,
+        "muscle": 0.72,
+        "proportions": 0.52,
+        "race": {
+          "asian": 0.92,
+          "caucasian": 0.05,
+          "african": 0.03
+        }
+      },
+      "garment": "shangfan_apron",
+      "headwear": "bamboo_hat",
+      "prop": "goods_basket",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.973,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_30_carpenter_lod0.glb",
+          "triangles": 10508,
+          "mb": 0.38,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_30_carpenter_lod0_opt.glb",
+          "opt_mb": 0.116,
+          "opt_tris": 10508
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_30_carpenter_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.187,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_30_carpenter_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_30_carpenter_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.114,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_30_carpenter_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.65,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_30_carpenter.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_31_lantern_maker",
+      "name_zh": "扎灯艺人",
+      "role_zh": "工匠",
+      "anim_profile": "elder",
+      "phenotype": {
+        "age": 0.76,
+        "gender": 0.92,
+        "height": 0.5,
+        "weight": 0.36,
+        "muscle": 0.34,
+        "proportions": 0.48,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "elder_robe",
+      "headwear": "elder_topknot",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.7,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_31_lantern_maker_lod0.glb",
+          "triangles": 10652,
+          "mb": 0.386,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_31_lantern_maker_lod0_opt.glb",
+          "opt_mb": 0.115,
+          "opt_tris": 10652
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_31_lantern_maker_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.189,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_31_lantern_maker_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_31_lantern_maker_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.115,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_31_lantern_maker_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.68,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_31_lantern_maker.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_32_spice_merchant",
+      "name_zh": "西域香料商",
+      "role_zh": "商贩",
+      "anim_profile": "stout",
+      "phenotype": {
+        "age": 0.52,
+        "gender": 0.98,
+        "height": 0.74,
+        "weight": 0.72,
+        "muscle": 0.58,
+        "proportions": 0.52,
+        "race": {
+          "asian": 0.3,
+          "caucasian": 0.62,
+          "african": 0.08
+        }
+      },
+      "garment": "hufu_robe",
+      "headwear": "hufu_hat",
+      "prop": "goods_basket",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 2.159,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_32_spice_merchant_lod0.glb",
+          "triangles": 10384,
+          "mb": 0.377,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_32_spice_merchant_lod0_opt.glb",
+          "opt_mb": 0.114,
+          "opt_tris": 10384
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_32_spice_merchant_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.188,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_32_spice_merchant_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_32_spice_merchant_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.115,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_32_spice_merchant_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.77,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_32_spice_merchant.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_33_hu_female_dancer",
+      "name_zh": "胡旋女乐",
+      "role_zh": "乐师",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.32,
+        "gender": 0.04,
+        "height": 0.54,
+        "weight": 0.36,
+        "muscle": 0.32,
+        "proportions": 0.56,
+        "race": {
+          "asian": 0.4,
+          "caucasian": 0.54,
+          "african": 0.06
+        }
+      },
+      "garment": "musician_robe",
+      "headwear": "hufu_hat",
+      "prop": "pipa",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.501,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_33_hu_female_dancer_lod0.glb",
+          "triangles": 10240,
+          "mb": 0.377,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_33_hu_female_dancer_lod0_opt.glb",
+          "opt_mb": 0.112,
+          "opt_tris": 10240
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_33_hu_female_dancer_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.192,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_33_hu_female_dancer_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_33_hu_female_dancer_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.119,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_33_hu_female_dancer_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1796
+        }
+      },
+      "elapsed_sec": 1.96,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_33_hu_female_dancer.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_34_male_flutist",
+      "name_zh": "青衣笛师",
+      "role_zh": "乐师",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.38,
+        "gender": 0.92,
+        "height": 0.66,
+        "weight": 0.34,
+        "muscle": 0.36,
+        "proportions": 0.56,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "musician_robe",
+      "headwear": "soft_futou",
+      "prop": "flute",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.8,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_34_male_flutist_lod0.glb",
+          "triangles": 10228,
+          "mb": 0.365,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_34_male_flutist_lod0_opt.glb",
+          "opt_mb": 0.112,
+          "opt_tris": 10228
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_34_male_flutist_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.181,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_34_male_flutist_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_34_male_flutist_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.108,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_34_male_flutist_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1794
+        }
+      },
+      "elapsed_sec": 1.77,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_34_male_flutist.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_35_night_stroller_m",
+      "name_zh": "赏灯中年客",
+      "role_zh": "游客",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.54,
+        "gender": 0.95,
+        "height": 0.62,
+        "weight": 0.56,
+        "muscle": 0.44,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.92,
+          "caucasian": 0.05,
+          "african": 0.03
+        }
+      },
+      "garment": "lanpao",
+      "headwear": "futou",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.896,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_35_night_stroller_m_lod0.glb",
+          "triangles": 10652,
+          "mb": 0.382,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_35_night_stroller_m_lod0_opt.glb",
+          "opt_mb": 0.116,
+          "opt_tris": 10652
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_35_night_stroller_m_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.185,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_35_night_stroller_m_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_35_night_stroller_m_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.112,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_35_night_stroller_m_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.65,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_35_night_stroller_m.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_36_night_stroller_f",
+      "name_zh": "赏灯少妇",
+      "role_zh": "游客",
+      "anim_profile": "noble_lady",
+      "phenotype": {
+        "age": 0.42,
+        "gender": 0.05,
+        "height": 0.48,
+        "weight": 0.5,
+        "muscle": 0.24,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "qixiong_ruqun",
+      "headwear": "duoma_ji",
+      "prop": "lantern",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.545,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_36_night_stroller_f_lod0.glb",
+          "triangles": 10964,
+          "mb": 0.397,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_36_night_stroller_f_lod0_opt.glb",
+          "opt_mb": 0.118,
+          "opt_tris": 10964
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_36_night_stroller_f_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.19,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_36_night_stroller_f_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_36_night_stroller_f_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.117,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_36_night_stroller_f_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.6,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_36_night_stroller_f.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_37_elder_patron",
+      "name_zh": "富态老翁",
+      "role_zh": "市民",
+      "anim_profile": "elder",
+      "phenotype": {
+        "age": 0.84,
+        "gender": 0.96,
+        "height": 0.56,
+        "weight": 0.76,
+        "muscle": 0.32,
+        "proportions": 0.46,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "elder_robe",
+      "headwear": "elder_topknot",
+      "prop": "fan",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.767,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_37_elder_patron_lod0.glb",
+          "triangles": 10440,
+          "mb": 0.386,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_37_elder_patron_lod0_opt.glb",
+          "opt_mb": 0.114,
+          "opt_tris": 10440
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_37_elder_patron_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.196,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_37_elder_patron_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_37_elder_patron_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.122,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_37_elder_patron_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.81,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_37_elder_patron.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_38_elder_matron",
+      "name_zh": "华服老夫人",
+      "role_zh": "市民",
+      "anim_profile": "elder",
+      "phenotype": {
+        "age": 0.82,
+        "gender": 0.06,
+        "height": 0.44,
+        "weight": 0.64,
+        "muscle": 0.24,
+        "proportions": 0.46,
+        "race": {
+          "asian": 0.94,
+          "caucasian": 0.04,
+          "african": 0.02
+        }
+      },
+      "garment": "banbi_ruqun",
+      "headwear": "gao_ji",
+      "prop": "walking_staff",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.628,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_38_elder_matron_lod0.glb",
+          "triangles": 10908,
+          "mb": 0.395,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_38_elder_matron_lod0_opt.glb",
+          "opt_mb": 0.118,
+          "opt_tris": 10908
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_38_elder_matron_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.19,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_38_elder_matron_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_38_elder_matron_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.117,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_38_elder_matron_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.65,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_38_elder_matron.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_39_weaver_woman",
+      "name_zh": "织布女工",
+      "role_zh": "工匠",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.4,
+        "gender": 0.06,
+        "height": 0.46,
+        "weight": 0.42,
+        "muscle": 0.34,
+        "proportions": 0.5,
+        "race": {
+          "asian": 0.93,
+          "caucasian": 0.05,
+          "african": 0.02
+        }
+      },
+      "garment": "shangfan_apron",
+      "headwear": "shuanghuan_ji",
+      "prop": "goods_basket",
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.524,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_39_weaver_woman_lod0.glb",
+          "triangles": 11316,
+          "mb": 0.412,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_39_weaver_woman_lod0_opt.glb",
+          "opt_mb": 0.121,
+          "opt_tris": 11316
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_39_weaver_woman_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.195,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_39_weaver_woman_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_39_weaver_woman_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.121,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_39_weaver_woman_lod2_opt.glb",
+          "opt_mb": 0.037,
+          "opt_tris": 1795
+        }
+      },
+      "elapsed_sec": 1.62,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_39_weaver_woman.png"
+      ],
+      "materials": 1
+    },
+    {
+      "id": "npc_40_young_citizen",
+      "name_zh": "长安青年郎",
+      "role_zh": "市民",
+      "anim_profile": "adult_standard",
+      "phenotype": {
+        "age": 0.3,
+        "gender": 0.94,
+        "height": 0.66,
+        "weight": 0.44,
+        "muscle": 0.56,
+        "proportions": 0.54,
+        "race": {
+          "asian": 0.92,
+          "caucasian": 0.05,
+          "african": 0.03
+        }
+      },
+      "garment": "hufu_robe",
+      "headwear": "soft_futou",
+      "prop": null,
+      "license": "CC0-1.0",
+      "commercial_cleared": true,
+      "rig_name": "game_engine",
+      "bones": 53,
+      "height_m": 1.718,
+      "lods": {
+        "lod0": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod0\\npc_40_young_citizen_lod0.glb",
+          "triangles": 10608,
+          "mb": 0.373,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod0/npc_40_young_citizen_lod0_opt.glb",
+          "opt_mb": 0.115,
+          "opt_tris": 10608
+        },
+        "lod1": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod1\\npc_40_young_citizen_lod1.glb",
+          "triangles": 4200,
+          "mb": 0.178,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod1/npc_40_young_citizen_lod1_opt.glb",
+          "opt_mb": 0.06,
+          "opt_tris": 4200
+        },
+        "lod2": {
+          "glb": "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\library_40_singlemat\\lod2\\npc_40_young_citizen_lod2.glb",
+          "triangles": 1800,
+          "mb": 0.105,
+          "opt_rel_path": "assets/track_b_mpfb/library_40_singlemat_opt/lod2/npc_40_young_citizen_lod2_opt.glb",
+          "opt_mb": 0.036,
+          "opt_tris": 1794
+        }
+      },
+      "elapsed_sec": 1.83,
+      "renders": [
+        "D:\\AI3D-Workstation\\assets\\track_b_mpfb\\renders_40_sm_B\\npc_40_young_citizen.png"
+      ],
+      "materials": 1
+    }
+  ],
+  "quarantined_unverified_characters": [
+    {
+      "id": "char_01_child_girl",
+      "role_zh": "双丫髻女童",
+      "original_path": "C:\\Users\\LENOVO\\OneDrive\\文档\\ChatGPT\\character-lab\\models\\99OLosmZMI9unG2tPOvsYFcO7ZogqIaUJf2V.glb",
+      "original_mb": 48.59,
+      "original_tris": 1490982,
+      "gltf_header_generator": "pygltflib@v1.16.5",
+      "gltf_header_copyright": null,
+      "license_status": "UNKNOWN_UNVERIFIED",
+      "commercial_cleared": false,
+      "notes": "GLB header contains no copyright/platform metadata. Must confirm generating platform & account tier before commercial release."
+    },
+    {
+      "id": "char_02_adult_male",
+      "role_zh": "幞头文士",
+      "original_path": "C:\\Users\\LENOVO\\OneDrive\\文档\\ChatGPT\\character-lab\\models\\ZT41wyGoYHoS4uUkl7Eb8raP1eWlmzJjs2Hx.glb",
+      "original_mb": 48.53,
+      "original_tris": 1469458,
+      "gltf_header_generator": "pygltflib@v1.16.5",
+      "gltf_header_copyright": null,
+      "license_status": "UNKNOWN_UNVERIFIED",
+      "commercial_cleared": false,
+      "notes": "GLB header contains no copyright/platform metadata. Isolated from CC0 assets."
+    },
+    {
+      "id": "char_03_elder_merchant",
+      "role_zh": "老掌柜/商贩",
+      "original_path": "C:\\Users\\LENOVO\\OneDrive\\文档\\ChatGPT\\character-lab\\models\\n5lxZsZMd0wAtwMlc5efM75uIONMHUKa5O7y.glb",
+      "original_mb": 47.84,
+      "original_tris": 1493074,
+      "gltf_header_generator": "pygltflib@v1.16.5",
+      "gltf_header_copyright": null,
+      "license_status": "UNKNOWN_UNVERIFIED",
+      "commercial_cleared": false,
+      "notes": "GLB header contains no copyright/platform metadata. Isolated from CC0 assets."
+    },
+    {
+      "id": "char_04_adult_female",
+      "role_zh": "齐胸襦裙仕女",
+      "original_path": "C:\\Users\\LENOVO\\OneDrive\\文档\\ChatGPT\\character-lab\\models\\zMPlMHKH3O9Yd5b6rEtPuMSWZp3QTch8Wyrd.glb",
+      "original_mb": 47.52,
+      "original_tris": 1486718,
+      "gltf_header_generator": "pygltflib@v1.16.5",
+      "gltf_header_copyright": null,
+      "license_status": "UNKNOWN_UNVERIFIED",
+      "commercial_cleared": false,
+      "notes": "GLB header contains no copyright/platform metadata. Isolated from CC0 assets."
+    }
+  ]
+}

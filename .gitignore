@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Temporary outputs & caches
+tmp/
+*.log
+npm-debug.log*
+.npm/
+.cache/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Archives
+*.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local IDE / editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sensitive configuration & credentials
+.env
+.env.local
+.env.*.local
+*.pem
+*.key

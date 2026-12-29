@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>长安 · 万家灯火</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<style>
+:root{color-scheme:dark;--ivory:#fff3dc;--gold:#f2ca8a;--ink:#1b1012f2;--vermilion:#af3122}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;overflow:hidden;background:#100f19;color:var(--ivory);font:16px 'STKaiti','KaiTi','Songti SC',serif;user-select:none}
+body>canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}body>canvas:active{cursor:grabbing}
+#loading{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse at 50% 78%,#422120,#0c1221 70%);pointer-events:none;z-index:50;transition:opacity .56s}
+#loading strong{font:normal 42px STXingkai,KaiTi,serif;letter-spacing:.13em}#loading span{margin-top:19px;letter-spacing:.43em;color:var(--gold);font-size:15px}
+[hidden]{display:none!important}
+#hud{position:fixed;inset:0;pointer-events:none;transition:opacity .38s}
+#hud:before{content:"";position:absolute;inset:0;background:linear-gradient(#0b0a16a6,transparent 19%,transparent 74%,#0d0a16cc)}
+header,footer{display:flex;align-items:center;gap:10px;position:absolute;inset-inline:clamp(16px,2.8vw,64px)}
+header{top:calc(clamp(16px,3.2vh,44px) + env(safe-area-inset-top,0px))}footer{bottom:calc(clamp(14px,3.2vh,44px) + env(safe-area-inset-bottom,0px));justify-content:space-between;flex-wrap:wrap}
+#brand{font:normal 35px/1 STXingkai,KaiTi,serif;letter-spacing:.09em;text-shadow:0 2px 9px #0e060a,0 0 2px #000;white-space:nowrap;flex-shrink:0}#brand small{font-size:21px;letter-spacing:.17em}
+.seal{display:inline-grid;place-items:center;vertical-align:middle;font:normal 13px/1.03 KaiTi,serif;border-radius:3px;background:var(--vermilion);padding:4px 3px;box-shadow:inset 0 0 0 1px #ffa979a6;color:#ffe2b1;flex-shrink:0}
+#coinBadge{margin-left:8px;padding:4px 12px;border-radius:16px;background:#241414cc;border:1px solid #f2ca8a88;color:#ffd984;font-size:15px;letter-spacing:.06em;text-shadow:0 1px 4px #000}
+nav{margin-left:auto;display:flex;gap:7px;align-items:center} button{border:1px solid #ffd49788;background:#140d17cc;backdrop-filter:blur(12px);font:inherit;color:var(--ivory);cursor:pointer;pointer-events:auto;transition:background .2s,border-color .2s,transform .12s;padding:9px 15px;letter-spacing:.07em;border-radius:3px}
+button:hover,button:focus-visible{border-color:var(--gold);background:#64251de8}button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav button{width:39px;height:39px;padding:7px;border-radius:50%;display:grid;place-items:center;letter-spacing:0;font-size:16px}
+nav button.pill{width:auto;border-radius:20px;padding:0 13px;font-size:14px;letter-spacing:.06em}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+#sound[aria-pressed=true],#subBtn[aria-pressed=true],button.on{background:#863124;border-color:var(--gold)}
+#chapter{font-size:20px;letter-spacing:.14em;text-shadow:0 2px 8px #000,0 1px 2px #000}
+#eyebrow{display:block;color:var(--gold);font-size:13px;margin-bottom:5px;letter-spacing:.14em;text-shadow:0 1px 6px #000}
+#tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap}#tools button{height:40px;padding-inline:12px;font-size:14px}
+#playDrawer{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#playDrawer.collapsed{display:none}
+#playMenuBtn{background:#5d2515e8;border-color:#f6c57a}
+#paradeBtn{background:#5c2018e8;border-color:#f2b574}
+#subtitle{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);width:max-content;max-width:88vw;padding:7px 18px;background:#120b14d4;border-block:1px solid #e7be7c66;font-size:15px;letter-spacing:.08em;color:#f8e2bd;border-radius:2px;pointer-events:none;text-align:center}
+#subtitle b{color:var(--gold);font-weight:normal;margin-right:6px}
+#heldBar{position:absolute;left:24px;bottom:98px;pointer-events:auto;display:flex;align-items:center;gap:8px;padding:6px 12px;background:#1e1116de;border:1px solid #e8bf7d88;border-radius:20px;box-shadow:0 6px 20px #0007;font-size:14px;color:#ffebc2}
+#heldBar button{height:28px;padding:0 10px;font-size:12px;border-radius:14px}
+.shopList{display:flex;flex-direction:column;gap:8px;margin:12px 0;text-align:left}
+.shopRow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;background:#221419cc;border:1px solid #d8a66255;border-radius:4px}
+.shopRow strong{font-weight:normal;font-size:16px;color:#fff0cf}
+.shopRow small{color:#d8bb90;font-size:13px;display:block}
+#mode{background:#8d2b1be8;border:1px solid #f9bd82;box-shadow:inset 0 0 0 2px #771f16}
+#mode:hover{background:#af3925}
+#ironBtn{background:#66220ee8;border-color:#ffad5c}
+#lanternBtn{background:#522512e8;border-color:#f6c57a}
+kbd{display:inline-block;border:1px solid #edcd9d6b;border-radius:3px;font:11px system-ui;padding:1px 4px;margin-left:5px}
+#toast,#prompt{position:absolute;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;background:var(--ink);border-block:1px solid #ffcc797a;color:#ffdfa9;text-align:center;padding:9px 22px;letter-spacing:.10em}
+#prompt{bottom:16%;background:#651e17ed;box-shadow:0 3px 18px #190d0b60;border:1px solid #edc891;font-size:17px;color:#fff1c9}#toast{top:148px}
+#mark{position:absolute;left:0;top:0;will-change:transform;text-align:center;width:max-content}
+#mark span{background:linear-gradient(90deg,#4b1812e6,#7b2d1be6);display:block;padding:5px 12px;border:1px solid #ebc1889e;font-size:14px;letter-spacing:.08em;border-radius:2px}
+#mark:after{content:'';display:block;width:1px;height:18px;margin:auto;background:linear-gradient(#ffd990,#ffc88769)}
+#mark.solved span{background:#163b34dd;color:#f5dcb3}
+#mark.heroTag span{background:linear-gradient(90deg,#30213fe8,#5b2a22e8);border-color:#ffd798;color:#fff2d1}
+#mark:before{content:'';position:absolute;bottom:-3px;left:calc(50% - 3px);width:6px;height:6px;transform:rotate(45deg);background:#ffd995}
+
+/* Sleek Aerial Glide Spirit Compass HUD (Top Center) */
+#glideHud{position:absolute;left:50%;top:82px;transform:translateX(-50%);pointer-events:auto;display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#25161bd9,#110f1ed9);border:1px solid #f0c27baa;border-radius:24px;padding:6px 16px;box-shadow:0 8px 26px #0008;font-size:14px;color:#ffeaaf;letter-spacing:.06em;white-space:nowrap}
+#glideHud button{height:30px;padding:0 12px;border-radius:16px;font-size:13px;background:#592718dd;border-color:#f2ca8a99}
+#glideHud button.on{background:#9b3519;border-color:#ffe494;color:#fff}
+
+/* Compact Translucent Mini-Game Bars (kept slim so 3D props stay unobstructed!) */
+.gameBar{position:absolute;left:50%;bottom:96px;transform:translateX(-50%);pointer-events:auto;background:linear-gradient(150deg,#261416d9,#130d19d9);backdrop-filter:blur(10px);border:1px solid #e6b87399;border-radius:6px;padding:9px 16px;box-shadow:0 10px 30px #0008;min-width:min(490px,92vw);text-align:center}
+.gameBar h3{margin:0 0 6px;font-weight:normal;font-size:15px;color:var(--gold);letter-spacing:.12em}
+.meterWrap{position:relative;height:13px;background:#120c14;border:1px solid #d8a66277;border-radius:7px;overflow:hidden;margin:6px 0 8px}
+.meterSweet{position:absolute;top:0;bottom:0;left:66%;width:24%;background:rgba(255,194,74,.42);border-inline:1px solid #ffd87d}
+.meterFill{position:absolute;top:0;bottom:0;left:0;width:0%;background:linear-gradient(90deg,#c7461d,#ffb84d,#fff2c2)}
+.barRow{display:flex;gap:7px;justify-content:center;align-items:center;flex-wrap:wrap}
+.barRow button{height:34px;padding:0 12px;font-size:13px}
+
+/* Stall Rush Orders placed cleanly near top so 3D counter & gliding dishes remain in center view! */
+#stallOrdersTop{position:absolute;left:50%;top:82px;transform:translateX(-50%);pointer-events:auto;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;max-width:92vw}
+.orderCard{background:#241418e0;backdrop-filter:blur(8px);border:1px solid #e6b87388;border-radius:5px;padding:7px 12px;min-width:124px;text-align:left;font-size:13px;cursor:pointer;box-shadow:0 6px 18px #0007;transition:transform .12s,border-color .15s}
+.orderCard:hover{transform:translateY(-2px);border-color:#ffe494}
+.orderCard strong{display:block;color:#ffebb8;font-weight:normal;font-size:14px}
+.orderCard span{color:#d5b994;font-size:12px}
+.orderCard .pBar{height:4px;background:#3a2325;margin-top:5px;border-radius:2px;overflow:hidden}
+.orderCard .pBar i{display:block;height:100%;background:linear-gradient(90deg,#e06526,#ffd06b)}
+.orderCard.match{border-color:#7effc4;box-shadow:0 0 18px #7effc466}
+.stationPin{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:auto;cursor:pointer;background:linear-gradient(135deg,#3b1b15e8,#1b1018e8);border:1px solid #ffd588aa;color:#fff0c4;font-size:13px;padding:4px 10px;border-radius:14px;box-shadow:0 4px 14px #0009;white-space:nowrap;transition:transform .12s,border-color .15s}
+.stationPin:hover,.stationPin.held{border-color:#7effc4;color:#d6ffec;background:#1c3d32eb}
+
+#pad{display:none;position:absolute;bottom:calc(104px + env(safe-area-inset-bottom,0px));left:22px;width:96px;height:96px;border-radius:100%;border:1px solid #faeac2a6;background:#140b1980;touch-action:none;pointer-events:auto;place-items:center}
+#pad i{background:#f6d8a2ac;border-radius:50%;width:39px;height:39px}
+dialog{width:min(500px,92vw);padding:26px 28px 22px;background:linear-gradient(145deg,#331e1dfc,#17111ffc);border:1px solid #d8a662;color:var(--ivory);box-shadow:inset 0 0 0 5px #231715,inset 0 0 0 6px #926736,0 26px 90px #0008;text-align:center}
+dialog::backdrop{background:#0807138c;backdrop-filter:blur(5px)}
+dialog h2{margin:4px 0 10px;font-weight:normal;font-size:24px;letter-spacing:.16em;color:var(--gold)}
+dialog .sub{color:#d8ba8c;font-size:14px;letter-spacing:.10em;margin:-2px 0 12px}
+dialog p{line-height:1.72;letter-spacing:.05em}dialog ul{text-align:left;list-style:none;padding:0;line-height:2.0}dialog li b{display:inline-block;color:var(--gold);width:42%;font-weight:400}
+#answers,.btnRow{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}#answers button,.btnRow button{padding:8px 14px}
+#feedback,#heroFeedback{min-height:22px;color:#f0bb76;margin:10px 0 0}
+
+/* Night-Sky Formation Drawing Canvas + Custom Text Input */
+#skyDrawCanvas{position:static;display:block;margin:8px auto;width:380px;max-width:100%;height:176px;background:radial-gradient(ellipse at 50% 85%,#2b1c26,#0c1020 75%);border:1px solid #e6b873aa;border-radius:4px;cursor:crosshair;touch-action:none}
+.skyTextRow{display:flex;gap:6px;justify-content:center;margin:8px 0 4px}
+.skyTextRow input{width:190px;padding:6px 10px;background:#160f19;border:1px solid #d8a66277;border-radius:3px;color:var(--ivory);font:inherit;font-size:14px;letter-spacing:.1em;text-align:center}
+.skyTextRow input:focus{outline:none;border-color:var(--gold)}
+.presetChips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0}
+.presetChips button{padding:4px 10px;font-size:13px;background:#2a1919;border-color:#d8a66266}
+
+#journalDialog{width:min(700px,94vw);text-align:left;padding:24px 26px}
+#journalDialog h2{text-align:center}
+.jGrid{display:grid;grid-template-columns:205px 1fr;gap:18px;align-items:start;margin-top:10px}
+#mapCanvas{position:static;width:205px;height:340px;display:block;border:1px solid #d8a66266;border-radius:3px;background:#140e18;cursor:default}
+.jList{display:flex;flex-direction:column;gap:6px;max-height:340px;overflow-y:auto;padding-right:6px;scrollbar-width:thin;scrollbar-color:#9b6f3b #181018;outline:none}
+dialog:focus,.jList:focus{outline:none}
+.jList::-webkit-scrollbar{width:6px}.jList::-webkit-scrollbar-track{background:#181018;border-radius:3px}.jList::-webkit-scrollbar-thumb{background:#9b6f3b;border-radius:3px}
+.jItem{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 11px;background:#21161cb8;border:1px solid #d8a66240;border-radius:3px}
+.jItem.done{border-color:#e8c17999;background:#2b221ab8}
+.jItem.play{border-color:#ffad5c88;background:#321b18c8}
+.jItem .jMeta{display:flex;flex-direction:column;gap:1px}
+.jItem strong{font-weight:normal;font-size:15px;color:var(--ivory)}
+.jItem small{font-size:12px;color:#cfb692;letter-spacing:.04em}
+.jItem .jRight{display:flex;align-items:center;gap:7px}
+.jStamp{font-size:11px;padding:2px 6px;border-radius:2px;border:1px solid #d8a66255;color:#bfa886}
+.jItem.done .jStamp{background:var(--vermilion);border-color:#ffb482;color:#ffe6bc}
+.jItem button{padding:4px 10px;font-size:13px}
+.jFoot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:10px;border-top:1px solid #d8a66238;font-size:14px;color:var(--gold)}
+body.clean #hud{opacity:0}body.clean #hud *{pointer-events:none!important}body.clean>canvas{cursor:none}
+@media(max-width:760px){#brand{font-size:22px}#brand small{font-size:13px}#coinBadge{display:none}.seal{font-size:11px}nav{gap:4px}nav button{width:34px;height:34px;padding:6px}nav button.pill{padding:0 8px;font-size:12px}#chapter{font-size:15px}#tools button{padding-inline:8px;font-size:12px;height:36px}kbd{display:none}#wide{display:none}.jGrid{grid-template-columns:1fr}#mapCanvas{width:100%;height:170px}}
+@media(max-width:470px){header,footer{inset-inline:10px;gap:5px}.seal,#quality,#subBtn{display:none}#brand{font-size:19px;letter-spacing:.02em}#brand small{font-size:12px;letter-spacing:.03em}#subtitle{bottom:104px;font-size:13px}}
+@media(pointer:coarse){body.walk #pad{display:grid}kbd{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<div id="loading"><strong>长安 · 万家灯火</strong><span>盛唐上元 · 正在点灯</span></div>
+<div id="hud">
+<header>
+  <div id="brand">长安<small> · 万家灯火</small></div><span class="seal">上<br>元</span>
+  <span id="coinBadge">铜钱 0 文</span>
+  <nav>
+    <button id="moodBtn" class="pill" title="切换夜色氛围 T">华灯初上</button>
+    <button id="journalBtn" class="pill" title="玩法速达图与游记 Tab">玩法图</button>
+    <button id="photoBtn" class="pill" title="盛唐宣纸留影 P">留影</button>
+    <button id="subBtn" title="市井轻字幕" aria-label="开关市井字幕" aria-pressed="true">词</button>
+    <button id="sound" title="市声与配乐 M" aria-label="开关市声与配乐" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 8l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.6"/><ellipse cx="17" cy="16" rx="3" ry="2.6"/><path id="slash" d="M3 3l18 18"/></svg></button>
+    <button id="quality" title="切换画质 Q" aria-label="切换画质">雅</button>
+    <button id="wide" title="全屏 F" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+    <button id="help" title="操作指南" aria-label="操作指南">?</button>
+  </nav>
+</header>
+
+<!-- Aerial Glide Spirit Compass HUD -->
+<div id="glideHud" hidden>
+  <span id="glideCompass">下一灯灵：朱雀初起 · 16米 · 0/12</span>
+  <button id="autoCruiseBtn">自动御风巡游<kbd>U</kbd></button>
+</div>
+
+<!-- Stall Rush Orders Floating Strip (Top Center, leaves 3D tea stall counter clear!) -->
+<div id="stallOrdersTop" hidden></div>
+
+<!-- Floating 3D Station Pins during Stall Mode (clickable directly on 3D counter props!) -->
+<div id="stallPins" hidden></div>
+
+<!-- Compact Playable Mini-Game Bars -->
+<div id="ironBar" class="gameBar" hidden>
+  <h3 id="ironTitle">实景打铁花 · 用鼠标快速划过空中炽热铁水球！（挥击方向决定铁花飞瀑）</h3>
+  <div class="barRow">
+    <button id="ironStrikeBtn" style="background:#9a2b14;border-color:#ffd07b">抛铁水 / 击打<kbd>Space</kbd></button>
+    <button id="ironExitBtn">收炉离开</button>
+  </div>
+</div>
+
+<div id="touhuBar" class="gameBar" hidden>
+  <h3 id="touhuTitle">盛唐青铜投壶 · 命中 0 箭（瞄准壶口/双耳，绿光即锁中！）</h3>
+  <div class="meterWrap"><div class="meterSweet" style="left:44%;width:26%"></div><div id="touhuFill" class="meterFill"></div></div>
+  <div class="barRow">
+    <button id="touhuThrowBtn" style="background:#8a3516;border-color:#ffd07b">按住蓄力 · 松手投箭<kbd>Space</kbd></button>
+    <button id="touhuExitBtn">收箭离开</button>
+  </div>
+</div>
+
+<div id="stallBar" class="gameBar" hidden>
+  <h3 id="stallTitle">胡记茶肆 · 点击柜台 3D 茶壶/元宵锅/花灯架备餐，再点上方客官端出！</h3>
+  <div class="barRow">
+    <button id="serve1">🍵 煎茶<kbd>1</kbd></button>
+    <button id="serve2">🍡 元宵<kbd>2</kbd></button>
+    <button id="serve3">🏮 花灯<kbd>3</kbd></button>
+    <button id="upCanopy" style="background:#462516">华灯连廊 50文</button>
+    <button id="upSky" style="background:#462516">走马灯楼 80文</button>
+    <button id="upIron" style="background:#662212">铁花大典 120文</button>
+    <button id="stallExitBtn">打烊</button>
+  </div>
+</div>
+
+<footer>
+  <div id="chapter"><span id="eyebrow"></span><span id="label"></span></div>
+  <div id="tools">
+    <div id="playDrawer" class="collapsed">
+      <button id="ironBtn" hidden title="非遗打铁花 B">打铁花<kbd>B</kbd></button>
+      <button id="lanternBtn" hidden title="手绘夜空千灯成阵 L">画空千灯<kbd>L</kbd></button>
+      <button id="touhuBtn" hidden title="3D物理投壶 J">投壶<kbd>J</kbd></button>
+      <button id="stallBtn" hidden title="胡记夜市掌柜 K">当掌柜<kbd>K</kbd></button>
+      <button id="glideBtn" hidden title="轻功御风飞檐集灵 V">御风<kbd>V</kbd></button>
+      <button id="handBtn" hidden title="第一人称雕花宫灯 G（N键换灯色）">提灯<kbd>G</kbd></button>
+    </div>
+    <button id="playMenuBtn" hidden title="展开或收起庙会游艺">游艺 ▴</button>
+    <button id="bagBtn" hidden title="查看行囊中的吃食与器物 I">行囊<kbd>I</kbd></button>
+    <button id="paradeBtn" hidden title="盛唐上元大典：鱼灯巡游+铁花+千灯+烟花 O">上元大典<kbd>O</kbd></button>
+    <button id="fire" hidden>烟花<kbd>R</kbd></button>
+    <button id="clear">清屏<kbd>H</kbd></button>
+    <button id="mode"></button>
+  </div>
+</footer>
+<div id="mark" hidden><span></span></div><button id="prompt" hidden>按 E 交互</button><div id="heldBar" hidden><span id="heldName"></span><button id="heldUseBtn" style="background:#8f2b1c;border-color:#f8c484">品尝</button><button id="heldStowBtn">收起</button></div><div id="subtitle" hidden></div><div id="toast" hidden></div><div id="pad"><i></i></div>
+</div>
+
+<dialog id="instructions"><h2>长安上元 · 玩法指南</h2><p>按下 C 入城漫游，朱雀长街不只是观景——你可以亲手挥勺打铁花、在夜空手绘或题字召唤 220 盏天灯成阵、玩 3D 青铜双耳投壶、当一局夜市掌柜实时升级灯市与走马灯楼，或一键御风飞上屋檐收集 12 枚流光莲花灯灵！</p>
+<ul>
+  <li><b>B · L</b>非遗打铁花 · 夜空手绘/题字千灯成阵</li>
+  <li><b>J · K</b>3D 物理投壶（贯耳+50文） · 胡记茶肆掌柜</li>
+  <li><b>V · U</b>御风飞檐集灵 · 一键自动御风巡游</li>
+  <li><b>G · N</b>手持雕花六角宫灯 · 切换三种灯色</li>
+  <li><b>E · Tab</b>近前交互/人物夜话 · 玩法速达图</li>
+  <li><b>T · P · R</b>换夜色 · 宣纸留影 · 放烟花</li>
+</ul>
+<button id="close">开始上元夜游</button></dialog>
+
+<dialog id="riddle"><h2>猜灯谜</h2><p id="question"></p><div id="answers"></div><p id="feedback" aria-live="polite"></p><div class="btnRow"><button id="moreRiddle" hidden>再猜一题</button><button id="leave">再逛逛</button></div></dialog>
+
+<dialog id="heroDialog"><h2 id="heroName">长安夜话</h2><div class="sub" id="heroTitle"></div><p id="heroStory"></p><div id="heroChoices" class="btnRow"></div><p id="heroFeedback" aria-live="polite"></p><div class="btnRow"><button id="heroActionBtn"></button><button id="heroClose">作别</button></div></dialog>
+
+<dialog id="skyDrawDialog"><h2>夜空手绘 · 千灯成阵</h2><div class="sub">用鼠标手绘一笔，或输入任意 1~4 个汉字——220 盏孔明灯将腾空拼出你的盛唐星阵！</div>
+<canvas id="skyDrawCanvas" width="380" height="176"></canvas>
+<div class="skyTextRow">
+  <input id="skyTextInput" maxlength="4" placeholder="输入1~4字（如：长安/心愿）" value="长安">
+  <button id="skyTextApplyBtn">生成字阵</button>
+</div>
+<div class="presetChips" id="skyPresets">
+  <button data-t="长安">「长安」</button>
+  <button data-t="大唐">「大唐」</button>
+  <button data-t="上元">「上元」</button>
+  <button data-t="福">「福」</button>
+  <button data-shape="heart">❤ 爱心</button>
+  <button data-shape="moon">🌙 明月</button>
+  <button id="skyClearBtn">重画</button>
+</div>
+<div class="btnRow"><button id="launchSkyBtn" style="background:#8d2b1be8;border-color:#f9bd82">引燃 220 盏天灯成阵！</button><button id="skyCloseBtn">暂不放飞</button></div>
+</dialog>
+
+<dialog id="shopDialog"><h2 id="shopTitle">长安小摊</h2><div class="sub" id="shopGreeting"></div><div id="shopList" class="shopList"></div><div class="btnRow"><button id="shopClose">再逛逛</button></div></dialog>
+
+<dialog id="bagDialog"><h2>随身行囊</h2><div class="sub">买下的吃食与盛唐器物都在这里，随时可取出把玩、品尝或收起。</div><div id="bagList" class="shopList"></div><div class="btnRow"><button id="bagClose">合上行囊</button></div></dialog>
+
+<dialog id="journalDialog"><h2>长安玩法速达图 · 上元游记</h2>
+<div class="jGrid">
+  <canvas id="mapCanvas" width="205" height="340"></canvas>
+  <div class="jList" id="journalList"></div>
+</div>
+<div class="jFoot"><span id="journalSummary">铜钱 0 文 · 灯灵 0/12 · 印章 0/7</span><div style="display:flex;gap:6px"><button id="grandBtn" style="background:#8d2b1be8;border-color:#f9bd82">启幕上元大典</button><button id="resetSaveBtn">重置存档</button><button id="journalClose">收起</button></div></div>
+</dialog>
+<script>/*PROGRAM*/</script></body></html>

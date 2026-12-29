@@ -1,0 +1,6 @@
+{
+ "name":"changan-lantern-night","private":true,"version":"2.0.0","type":"module",
+ "scripts":{"build":"node tools/build.mjs","test":"node tools/verify.mjs","film":"node tools/live.mjs","photos":"node tools/stills.mjs","route":"node tools/route.mjs","spacing":"node tools/spacing.mjs","start":"node tools/start.mjs"},
+ "dependencies":{"three":"0.180.0"},
+ "devDependencies":{"esbuild":"0.28.2","playwright-core":"^1.56.1"}
+}

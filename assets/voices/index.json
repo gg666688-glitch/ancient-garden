@@ -1,0 +1,177 @@
+[
+  {
+    "file": "vendor0-1.mp3",
+    "kind": "vendor0",
+    "gender": "m",
+    "line": "热汤饼喽！客官，来一碗？",
+    "duration": 3.609
+  },
+  {
+    "file": "vendor0-2.mp3",
+    "kind": "vendor0",
+    "gender": "m",
+    "line": "刚出笼的枣糕，趁热吃啊！",
+    "duration": 2.678
+  },
+  {
+    "file": "vendor0-3.mp3",
+    "kind": "vendor0",
+    "gender": "m",
+    "line": "您坐，汤饼这就来！",
+    "duration": 2.107
+  },
+  {
+    "file": "vendor1-1.mp3",
+    "kind": "vendor1",
+    "gender": "m",
+    "line": "糖葫芦喽，酸酸甜甜的糖葫芦！",
+    "duration": 4.131
+  },
+  {
+    "file": "vendor1-2.mp3",
+    "kind": "vendor1",
+    "gender": "m",
+    "line": "小郎君，挑一串吧！",
+    "duration": 2.387
+  },
+  {
+    "file": "vendor1-3.mp3",
+    "kind": "vendor1",
+    "gender": "m",
+    "line": "蜜饯，果子，来尝一尝！",
+    "duration": 2.643
+  },
+  {
+    "file": "vendor2-1.mp3",
+    "kind": "vendor2",
+    "gender": "f",
+    "line": "走累了吧？坐下喝盏茶。",
+    "duration": 2.557
+  },
+  {
+    "file": "vendor2-2.mp3",
+    "kind": "vendor2",
+    "gender": "f",
+    "line": "新煎的茶，您闻闻这香气。",
+    "duration": 2.752
+  },
+  {
+    "file": "vendor2-3.mp3",
+    "kind": "vendor2",
+    "gender": "f",
+    "line": "这茶还烫，您慢些喝。",
+    "duration": 2.473
+  },
+  {
+    "file": "vendor3-1.mp3",
+    "kind": "vendor3",
+    "gender": "f",
+    "line": "卖花灯喽！来挑一盏吧！",
+    "duration": 2.54
+  },
+  {
+    "file": "vendor3-2.mp3",
+    "kind": "vendor3",
+    "gender": "f",
+    "line": "小娘子，这盏给你留着呢！",
+    "duration": 2.216
+  },
+  {
+    "file": "vendor3-3.mp3",
+    "kind": "vendor3",
+    "gender": "f",
+    "line": "瞧这花灯，点起来多好看！",
+    "duration": 2.456
+  },
+  {
+    "file": "vendor4-1.mp3",
+    "kind": "vendor4",
+    "gender": "f",
+    "line": "来瞧瞧，新到的云锦！",
+    "duration": 2.292
+  },
+  {
+    "file": "vendor4-2.mp3",
+    "kind": "vendor4",
+    "gender": "f",
+    "line": "这把纸伞，画的是牡丹。",
+    "duration": 2.656
+  },
+  {
+    "file": "vendor4-3.mp3",
+    "kind": "vendor4",
+    "gender": "f",
+    "line": "娘子，拿到灯下来瞧，更好看。",
+    "duration": 3.248
+  },
+  {
+    "file": "friendA-1.mp3",
+    "kind": "friendA",
+    "gender": "f",
+    "line": "哎，你猜出那道灯谜了？",
+    "duration": 2.459
+  },
+  {
+    "file": "friendB-1.mp3",
+    "kind": "friendB",
+    "gender": "m",
+    "line": "嘘，先别说，让我再想想。",
+    "duration": 2.828
+  },
+  {
+    "file": "friendA-2.mp3",
+    "kind": "friendA",
+    "gender": "f",
+    "line": "今年的灯会，比去年还热闹呢。",
+    "duration": 3.134
+  },
+  {
+    "file": "friendB-2.mp3",
+    "kind": "friendB",
+    "gender": "m",
+    "line": "走，咱们去城楼那边看烟花。",
+    "duration": 3.103
+  },
+  {
+    "file": "friendA-3.mp3",
+    "kind": "friendA",
+    "gender": "f",
+    "line": "你闻，哪里来的桂花香？",
+    "duration": 2.224
+  },
+  {
+    "file": "friendB-3.mp3",
+    "kind": "friendB",
+    "gender": "m",
+    "line": "前头那家，又在蒸糕了。",
+    "duration": 2.581
+  },
+  {
+    "file": "kidA-1.mp3",
+    "kind": "kidA",
+    "gender": "f",
+    "line": "来呀，你追我呀！",
+    "duration": 1.466
+  },
+  {
+    "file": "kidB-1.mp3",
+    "kind": "kidB",
+    "gender": "m",
+    "line": "等等我！",
+    "duration": 1.153
+  },
+  {
+    "file": "kidA-2.mp3",
+    "kind": "kidA",
+    "gender": "f",
+    "line": "追不上我啦！",
+    "duration": 1.18
+  },
+  {
+    "file": "kidB-2.mp3",
+    "kind": "kidB",
+    "gender": "m",
+    "line": "我来啦！",
+    "duration": 1.162
+  }
+]

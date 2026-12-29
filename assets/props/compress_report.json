@@ -1,0 +1,112 @@
+[
+  {
+    "file": "tang_arrow_opt.glb",
+    "before_mb": 0.018,
+    "after_mb": 0.011,
+    "saved_pct": 40.1,
+    "triangles": 424,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_fan_opt.glb",
+    "before_mb": 0.107,
+    "after_mb": 0.037,
+    "saved_pct": 65.3,
+    "triangles": 3256,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_hand_lantern_opt.glb",
+    "before_mb": 0.057,
+    "after_mb": 0.029,
+    "saved_pct": 48.5,
+    "triangles": 1440,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_iron_forge_opt.glb",
+    "before_mb": 0.038,
+    "after_mb": 0.019,
+    "saved_pct": 49.7,
+    "triangles": 932,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_jujube_cake_opt.glb",
+    "before_mb": 0.373,
+    "after_mb": 0.125,
+    "saved_pct": 66.5,
+    "triangles": 11408,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_soup_bowl_opt.glb",
+    "before_mb": 0.111,
+    "after_mb": 0.039,
+    "saved_pct": 65.1,
+    "triangles": 4278,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_spirit_lantern_opt.glb",
+    "before_mb": 0.042,
+    "after_mb": 0.023,
+    "saved_pct": 45,
+    "triangles": 1608,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_tanghulu_opt.glb",
+    "before_mb": 0.26,
+    "after_mb": 0.085,
+    "saved_pct": 67.2,
+    "triangles": 9604,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_tea_cup_opt.glb",
+    "before_mb": 0.084,
+    "after_mb": 0.033,
+    "saved_pct": 61.1,
+    "triangles": 3538,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_touhu_pot_opt.glb",
+    "before_mb": 0.126,
+    "after_mb": 0.051,
+    "saved_pct": 59.5,
+    "triangles": 5914,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  },
+  {
+    "file": "tang_umbrella_opt.glb",
+    "before_mb": 0.091,
+    "after_mb": 0.025,
+    "saved_pct": 72,
+    "triangles": 1184,
+    "skins": 0,
+    "animations": 0,
+    "textures": 0
+  }
+]
